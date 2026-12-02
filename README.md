@@ -100,8 +100,8 @@
 ### الطريقة 1 — الإصدار الحالي (مباشر)
 
 ```bash
-wget https://github.com/kirolos558/we-ip-switcher-releases/releases/download/v1.0.2/we-ip-switcher_1.0.2_amd64.deb
-sudo apt install ./we-ip-switcher_1.0.2_amd64.deb
+wget https://github.com/kirolos558/we-ip-switcher-releases/releases/download/v1.0.3/we-ip-switcher_1.0.3_amd64.deb
+sudo apt install ./we-ip-switcher_1.0.3_amd64.deb
 ```
 
 ### الطريقة 2 — دائمًا أحدث إصدار
@@ -114,8 +114,8 @@ sudo apt install ./we-ip-switcher.deb
 ```
 
 > استخدم `apt` لا `dpkg`، حتى تُحلّ اعتماديات النظام تلقائيًا.
-> الحزمة موقَّعة بالبصمة: `2d82e614d94826265dc744be7a55ff8340f1882ae4f5d6484accf24573498dfb`
-> — تحقّق بـ `sha256sum we-ip-switcher_1.0.2_amd64.deb`.
+> الحزمة موقَّعة بالبصمة: `5af87ceb57c67faadbee341991304c2b5fe05e2d70535b5af2cc3e77ff1d1a2a`
+> — تحقّق بـ `sha256sum we-ip-switcher_1.0.3_amd64.deb`.
 
 ### بعد التثبيت
 
@@ -309,4 +309,4 @@ rm -rf ~/.local/state/we-ip-switcher ~/.local/share/we-ip-switcher
 
 ---
 
-<div align="right"><sub>WE IP Switcher 1.0.2 — Linux x86_64 — بدون Python، بدون كود مصدر.</sub></div>
+<div align="right"><sub>WE IP Switcher 1.0.3 — Linux x86_64 — بدون Python، بدون كود مصدر.</sub></div>
