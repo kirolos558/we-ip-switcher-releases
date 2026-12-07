@@ -7,7 +7,7 @@
 [![version](https://img.shields.io/github/v/release/kirolos558/we-ip-switcher-releases?label=version&color=orange)](https://github.com/kirolos558/we-ip-switcher-releases/releases/latest)
 [![downloads](https://img.shields.io/github/downloads/kirolos558/we-ip-switcher-releases/total?color=blue)](https://github.com/kirolos558/we-ip-switcher-releases/releases)
 [![platform](https://img.shields.io/badge/platform-Linux%20x86__64-2ea44f)](#المتطلبات)
-[![package](https://img.shields.io/badge/package-57%20MB-informational)](#التثبيت)
+[![package](https://img.shields.io/badge/package-58%20MB-informational)](#التثبيت)
 [![updates](https://img.shields.io/badge/updates-in--app-orange)](#التحديثات)
 [![source](https://img.shields.io/badge/source-private-lightgrey)](#الترخيص)
 
@@ -89,7 +89,7 @@
 | النظام | Linux x86_64 (amd64) |
 | glibc | **2.38 أو أحدث** — Ubuntu 24.04+، Debian 13+، Kali 2025+ |
 | سطح المكتب | X11 أو Wayland مع Qt |
-| الذاكرة/المساحة | ~164 MB مساحة مثبَّتة |
+| الذاكرة/المساحة | ~176 MB مساحة مثبَّتة |
 | Python | **غير مطلوب** — مضمّن داخل الحزمة |
 | TUN (اختياري) | حزمة `tun2socks` + المساعد المميّز |
 
@@ -100,8 +100,8 @@
 ### الطريقة 1 — الإصدار الحالي (مباشر)
 
 ```bash
-wget https://github.com/kirolos558/we-ip-switcher-releases/releases/download/v1.0.3/we-ip-switcher_1.0.3_amd64.deb
-sudo apt install ./we-ip-switcher_1.0.3_amd64.deb
+wget https://github.com/kirolos558/we-ip-switcher-releases/releases/download/v1.0.4/we-ip-switcher_1.0.4_amd64.deb
+sudo apt install ./we-ip-switcher_1.0.4_amd64.deb
 ```
 
 ### الطريقة 2 — دائمًا أحدث إصدار
@@ -114,8 +114,8 @@ sudo apt install ./we-ip-switcher.deb
 ```
 
 > استخدم `apt` لا `dpkg`، حتى تُحلّ اعتماديات النظام تلقائيًا.
-> الحزمة موقَّعة بالبصمة: `5af87ceb57c67faadbee341991304c2b5fe05e2d70535b5af2cc3e77ff1d1a2a`
-> — تحقّق بـ `sha256sum we-ip-switcher_1.0.3_amd64.deb`.
+> الحزمة موقَّعة بالبصمة: `be07f7348bffb417c7b01d37bd8bc383e1ea8e9300b533e9ad38bbacde34f7db`
+> — تحقّق بـ `sha256sum we-ip-switcher_1.0.4_amd64.deb`.
 
 ### بعد التثبيت
 
@@ -309,4 +309,4 @@ rm -rf ~/.local/state/we-ip-switcher ~/.local/share/we-ip-switcher
 
 ---
 
-<div align="right"><sub>WE IP Switcher 1.0.3 — Linux x86_64 — بدون Python، بدون كود مصدر.</sub></div>
+<div align="right"><sub>WE IP Switcher 1.0.4 — Linux x86_64 — بدون Python، بدون كود مصدر.</sub></div>
